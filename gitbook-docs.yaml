@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Avaman Tutorial
+  structure:
+    - type: space
+      key: space-avaman-tutorial
+      title: XOOPS Avaman Tutorial
+      path: avaman-tutorial
+      default: true
+      content:
+        directory: ./
